@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Тест по русскому языку — 6 класс (25 вопросов)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body { font-family: Arial, sans-serif; max-width:900px; margin:20px auto; padding:10px; }
+  h1 { font-size:1.6em; }
+  .question { margin:12px 0; padding:10px; border-radius:6px; background:#f7f7f7; }
+  .qtxt { margin-bottom:8px; }
+  .result { margin-top:18px; padding:12px; border-radius:6px; display:none; }
+  .correct { color: #0a7; }
+  .wrong { color: #c00; }
+  button { padding:8px 12px; font-size:1em; margin-right:8px; }
+  .small { font-size:0.9em; color:#555; }
+  input[type="text"] { padding:6px; width:60%; }
+</style>
+</head>
+<body>
+<h1>Тест по русскому языку — 6 класс (25 вопросов)</h1>
+<p class="small">Инструкция: введите своё имя, ответьте на вопросы и нажмите «Проверить». Тест автоматический — результат появится сразу. Можно скачать CSV с ответами.</p>
+
+<label>Фамилия и имя: <input id="studentName" type="text" placeholder="Иванов Иван"></label>
+
+<form id="quizForm">
+  <!-- 25 questions -->
+  <div class="question" data-q="1">
+    <div class="qtxt"><strong>1.</strong> Укажите часть речи слова <em>«быстро»</em>:</div>
+    <label><input type="radio" name="q1" value="A"> A) прилагательное</label><br>
+    <label><input type="radio" name="q1" value="B"> B) существительное</label><br>
+    <label><input type="radio" name="q1" value="C"> C) наречие</label><br>
+    <label><input type="radio" name="q1" value="D"> D) глагол</label>
+  </div>
+
+  <div class="question" data-q="2">
+    <div class="qtxt"><strong>2.</strong> Выберите правильное окончание: <em>«Я (писа___) письмо»</em></div>
+    <label><input type="radio" name="q2" value="A"> A) пишу</label><br>
+    <label><input type="radio" name="q2" value="B"> B) писал</label><br>
+    <label><input type="radio" name="q2" value="C"> C) писать</label><br>
+    <label><input type="radio" name="q2" value="D"> D) писала</label>
+  </div>
+
+  <div class="question" data-q="3">
+    <div class="qtxt"><strong>3.</strong> В каком слове правильно написана буква <em>ё</em>?</div>
+    <label><input type="radio" name="q3" value="A"> A) вёсла</label><br>
+    <label><input type="radio" name="q3" value="B"> B) веселый</label><br>
+    <label><input type="radio" name="q3" value="C"> C) елка</label><br>
+    <label><input type="radio" name="q3" value="D"> D) земля</label>
+  </div>
+
+  <div class="question" data-q="4">
+    <div class="qtxt"><strong>4.</strong> Выберите предложение с правильной пунктуацией:</div>
+    <label><input type="radio" name="q4" value="A"> A) Когда шёл дождь, мы остались дома.</label><br>
+    <label><input type="radio" name="q4" value="B"> B) Когда шёл дождь мы остались дома.</label><br>
+    <label><input type="radio" name="q4" value="C"> C) Когда шёл дождь; мы остались дома.</label><br>
+    <label><input type="radio" name="q4" value="D"> D) Когда, шёл дождь мы остались дома.</label>
+  </div>
+
+  <div class="question" data-q="5">
+    <div class="qtxt"><strong>5.</strong> Выберите слово, образованное приставкой:</div>
+    <label><input type="radio" name="q5" value="A"> A) переписка</label><br>
+    <label><input type="radio" name="q5" value="B"> B) стол</label><br>
+    <label><input type="radio" name="q5" value="C"> C) домик</label><br>
+    <label><input type="radio" name="q5" value="D"> D) бегать</label>
+  </div>
+
+  <div class="question" data-q="6">
+    <div class="qtxt"><strong>6.</strong> Выберите правильную форму множественного числа: <em>«яблоко»</em></div>
+    <label><input type="radio" name="q6" value="A"> A) яблоки</label><br>
+    <label><input type="radio" name="q6" value="B"> B) яблокоа</label><br>
+    <label><input type="radio" name="q6" value="C"> C) яблок</label><br>
+    <label><input type="radio" name="q6" value="D"> D) яблока</label>
+  </div>
+
+  <div class="question" data-q="7">
+    <div class="qtxt"><strong>7.</strong> Какое слово является синонимом к слову <em>«молодой»</em>?</div>
+    <label><input type="radio" name="q7" value="A"> A) юный</label><br>
+    <label><input type="radio" name="q7" value="B"> B) старый</label><br>
+    <label><input type="radio" name="q7" value="C"> C) большой</label><br>
+    <label><input type="radio" name="q7" value="D"> D) медленный</label>
+  </div>
+
+  <div class="question" data-q="8">
+    <div class="qtxt"><strong>8.</strong> Укажите правильный предлог: <em>«Я живу ___ Алматы»</em></div>
+    <label><input type="radio" name="q8" value="A"> A) в</label><br>
+    <label><input type="radio" name="q8" value="B"> B) на</label><br>
+    <label><input type="radio" name="q8" value="C"> C) к</label><br>
+    <label><input type="radio" name="q8" value="D"> D) у</label>
+  </div>
+
+  <div class="question" data-q="9">
+    <div class="qtxt"><strong>9.</strong> Выберите слово с безударной гласной в корне:</div>
+    <label><input type="radio" name="q9" value="A"> A) гора</label><br>
+    <label><input type="radio" name="q9" value="B"> B) стол</label><br>
+    <label><input type="radio" name="q9" value="C"> C) дом</label><br>
+    <label><input type="radio" name="q9" value="D"> D) ключ</label>
+  </div>
+
+  <div class="question" data-q="10">
+    <div class="qtxt"><strong>10.</strong> Вставьте нужную букву: <em>«п__ня» (существительное)</em></div>
+    <label><input type="radio" name="q10" value="A"> A) е (пеня)</label><br>
+    <label><input type="radio" name="q10" value="B"> B) о (поня)</label><br>
+    <label><input type="radio" name="q10" value="C"> C) и (пиня)</label><br>
+    <label><input type="radio" name="q10" value="D"> D) а (паня)</label>
+  </div>
+
+  <div class="question" data-q="11">
+    <div class="qtxt"><strong>11.</strong> Укажите слово с мягким знаком в середине:</div>
+    <label><input type="radio" name="q11" value="A"> A) коньки</label><br>
+    <label><input type="radio" name="q11" value="B"> B) коты</label><br>
+    <label><input type="radio" name="q11" value="C"> C) река</label><br>
+    <label><input type="radio" name="q11" value="D"> D) дом</label>
+  </div>
+
+  <div class="question" data-q="12">
+    <div class="qtxt"><strong>12.</strong> Выберите правильный антоним к слову <em>«храбрый»</em>:</div>
+    <label><input type="radio" name="q12" value="A"> A) трусливый</label><br>
+    <label><input type="radio" name="q12" value="B"> B) смелый</label><br>
+    <label><input type="radio" name="q12" value="C"> C) сильный</label><br>
+    <label><input type="radio" name="q12" value="D"> D) добрый</label>
+  </div>
+
+  <div class="question" data-q="13">
+    <div class="qtxt"><strong>13.</strong> Укажите слово, где нужно писать «нн»: <em>«крашен( )ый»</em></div>
+    <label><input type="radio" name="q13" value="A"> A) крашеный</label><br>
+    <label><input type="radio" name="q13" value="B"> B) крашенный</label><br>
+    <label><input type="radio" name="q13" value="C"> C) красяный</label><br>
+    <label><input type="radio" name="q13" value="D"> D) крашеный (оба варианты одинаковы)</label>
+  </div>
+
+  <div class="question" data-q="14">
+    <div class="qtxt"><strong>14.</strong> Закончите пословицу: <em>«Без труда нет ___»</em></div>
+    <label><input type="radio" name="q14" value="A"> A) смелости</label><br>
+    <label><input type="radio" name="q14" value="B"> B) плода</label><br>
+    <label><input type="radio" name="q14" value="C"> C) хлеба</label><br>
+    <label><input type="radio" name="q14" value="D"> D) дела</label>
+  </div>
+
+  <div class="question" data-q="15">
+    <div class="qtxt"><strong>15.</strong> Какой знак нужен в конце вопросительного предложения?</div>
+    <label><input type="radio" name="q15" value="A"> A) точка</label><br>
+    <label><input type="radio" name="q15" value="B"> B) вопросительный знак</label><br>
+    <label><input type="radio" name="q15" value="C"> C) восклицательный знак</label><br>
+    <label><input type="radio" name="q15" value="D"> D) запятая</label>
+  </div>
+
+  <div class="question" data-q="16">
+    <div class="qtxt"><strong>16.</strong> Выберите правильную форму глагола: <em>«Мы ___ домой»</em></div>
+    <label><input type="radio" name="q16" value="A"> A) идём</label><br>
+    <label><input type="radio" name="q16" value="B"> B) идёт</label><br>
+    <label><input type="radio" name="q16" value="C"> C) иду</label><br>
+    <label><input type="radio" name="q16" value="D"> D) идут</label>
+  </div>
+
+  <div class="question" data-q="17">
+    <div class="qtxt"><strong>17.</strong> Какой вариант — назывной падеж?</div>
+    <label><input type="radio" name="q17" value="A"> A) Родительный</label><br>
+    <label><input type="radio" name="q17" value="B"> B) Именительный</label><br>
+    <label><input type="radio" name="q17" value="C"> C) Дательный</label><br>
+    <label><input type="radio" name="q17" value="D"> D) Винительный</label>
+  </div>
+
+  <div class="question" data-q="18">
+    <div class="qtxt"><strong>18.</strong> Укажите слово с приставкой <em>при-</em>:</div>
+    <label><input type="radio" name="q18" value="A"> A) приплыть</label><br>
+    <label><input type="radio" name="q18" value="B"> B) подплыть</label><br>
+    <label><input type="radio" name="q18" value="C"> C) выплыть</label><br>
+    <label><input type="radio" name="q18" value="D"> D) переплыть</label>
+  </div>
+
+  <div class="question" data-q="19">
+    <div class="qtxt"><strong>19.</strong> Какое слово является глаголом?</div>
+    <label><input type="radio" name="q19" value="A"> A) красивый</label><br>
+    <label><input type="radio" name="q19" value="B"> B) быстро</label><br>
+    <label><input type="radio" name="q19" value="C"> C) читать</label><br>
+    <label><input type="radio" name="q19" value="D"> D) книга</label>
+  </div>
+
+  <div class="question" data-q="20">
+    <div class="qtxt"><strong>20.</strong> Выберите правильный вариант написания: <em>«она ___ (быть) дома» в прошедшем времени</em></div>
+    <label><input type="radio" name="q20" value="A"> A) была</label><br>
+    <label><input type="radio" name="q20" value="B"> B) была бы</label><br>
+    <label><input type="radio" name="q20" value="C"> C) былаю</label><br>
+    <label><input type="radio" name="q20" value="D"> D) было</label>
+  </div>
+
+  <div class="question" data-q="21">
+    <div class="qtxt"><strong>21.</strong> Выберите слово с приставкой и суффиксом: <em>«переписка» — приставка перепи- суффикс -ка</em></div>
+    <label><input type="radio" name="q21" value="A"> A) переписка</label><br>
+    <label><input type="radio" name="q21" value="B"> B) дом</label><br>
+    <label><input type="radio" name="q21" value="C"> C) окно</label><br>
+    <label><input type="radio" name="q21" value="D"> D) стол</label>
+  </div>
+
+  <div class="question" data-q="22">
+    <div class="qtxt"><strong>22.</strong> Укажите слово, где пишется "н" одна: <em>«ве(н)ок»</em></div>
+    <label><input type="radio" name="q22" value="A"> A) венок</label><br>
+    <label><input type="radio" name="q22" value="B"> B) венный</label><br>
+    <label><input type="radio" name="q22" value="C"> C) венно</label><br>
+    <label><input type="radio" name="q22" value="D"> D) веночек</label>
+  </div>
+
+  <div class="question" data-q="23">
+    <div class="qtxt"><strong>23.</strong> Какой предлог нужен: <em>«Он положил книгу ___ стол»</em></div>
+    <label><input type="radio" name="q23" value="A"> A) на</label><br>
+    <label><input type="radio" name="q23" value="B"> B) в</label><br>
+    <label><input type="radio" name="q23" value="C"> C) к</label><br>
+    <label><input type="radio" name="q23" value="D"> D) с</label>
+  </div>
+
+  <div class="question" data-q="24">
+    <div class="qtxt"><strong>24.</strong> Укажите форму сравнительной степени: <em>«большой — ___»</em></div>
+    <label><input type="radio" name="q24" value="A"> A) больше</label><br>
+    <label><input type="radio" name="q24" value="B"> B) больший</label><br>
+    <label><input type="radio" name="q24" value="C"> C) самый большой</label><br>
+    <label><input type="radio" name="q24" value="D"> D) более большой</label>
+  </div>
+
+  <div class="question" data-q="25">
+    <div class="qtxt"><strong>25.</strong> Короткий письменный ответ: Напишите род существительного <em>«море»</em>.</div>
+    <input type="text" name="q25" id="q25" placeholder="Ваш ответ">
+  </div>
+
+  <div style="margin-top:16px;">
+    <button type="button" id="checkBtn">Проверить</button>
+    <button type="button" id="downloadBtn" style="display:none;">Скачать результаты CSV</button>
+  </div>
+</form>
+
+<div id="result" class="result"></div>
+
+<script>
+const answers = {
+  q1: "C",
+  q2: "A",
+  q3: "A",
+  q4: "A",
+  q5: "A",
+  q6: "A",
+  q7: "A",
+  q8: "A",
+  q9: "A",
+  q10: "A",
+  q11: "A",
+  q12: "A",
+  q13: "B",
+  q14: "B",
+  q15: "B",
+  q16: "A",
+  q17: "B",
+  q18: "A",
+  q19: "C",
+  q20: "A",
+  q21: "A",
+  q22: "A",
+  q23: "A",
+  q24: "A"
+  // q25 handled separately (text)
+};
+
+function normalizeText(s){
+  return String(s || "").trim().toLowerCase().replace(/\s+/g," ");
+}
+
+function grade(){
+  const form = document.getElementById('quizForm');
+  let score = 0;
+  const total = 25;
+  const details = [];
+  for(let i=1;i<=24;i++){
+    const name = "q"+i;
+    const els = form.elements[name];
+    let value = "";
+    if(!els){
+      value = "";
+    } else if(els.length === undefined){
+      value = els.value;
+    } else {
+      for(const el of els){
+        if(el.checked){ value = el.value; break; }
+      }
+    }
+    const correct = answers[name];
+    const isCorrect = (normalizeText(value) === normalizeText(correct));
+    if(isCorrect) score++;
+    details.push({q:i, answer:value || "-", correct: correct, ok: isCorrect});
+  }
+  // q25 text input for 'море' (род: средний)
+  const txt = normalizeText(document.getElementById('q25').value);
+  const ok25 = (txt === "средний" || txt === "ср." || txt === "средний род" || txt === "ср род");
+  if(ok25) score++;
+  details.push({q:25, answer: document.getElementById('q25').value || "-", correct: "средний", ok: ok25});
+
+  return {score, total, details};
+}
+
+document.getElementById('checkBtn').addEventListener('click', function(){
+  const name = document.getElementById('studentName').value.trim();
+  if(!name){ if(!confirm("Вы не ввели имя — продолжить без имени?")) return; }
+  const res = grade();
+  const perc = Math.round(res.score / res.total * 100);
+  const out = document.getElementById('result');
+  out.style.display = 'block';
+  out.innerHTML = "<h3>Результат: " + res.score + " / " + res.total + " ("+perc+"%)</h3>";
+  out.innerHTML += "<p class='small'>Подробности (правильно/неправильно):</p>";
+  out.innerHTML += "<ol>";
+  res.details.forEach(d=>{
+    out.innerHTML += "<li>Вопрос "+d.q+" — ваш ответ: <strong>"+escapeHtml(d.answer)+"</strong>; правильный: <strong>"+escapeHtml(d.correct)+"</strong> — " + (d.ok? "<span class='correct'>Верно</span>":"<span class='wrong'>Неверно</span>") + "</li>";
+  });
+  out.innerHTML += "</ol>";
+  document.getElementById('downloadBtn').style.display = 'inline-block';
+  window._lastResult = {name: name || "Без имени", timestamp: new Date().toISOString(), result: res};
+});
+
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(m){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]; }); }
+
+document.getElementById('downloadBtn').addEventListener('click', function(){
+  const data = window._lastResult;
+  if(!data){ alert("Сначала нажмите «Проверить»"); return; }
+  let csv = "Имя,Время,Вопрос,Ваш ответ,Правильный,Верно\n";
+  data.result.details.forEach(d=>{
+    csv += `"${data.name}","${data.timestamp}",${d.q},"${String(d.answer).replace(/"/g,'""')}","${String(d.correct).replace(/"/g,'""')}",${d.ok}\n`;
+  });
+  const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = (data.name.replace(/\s+/g,'_') || "student") + "_russian_quiz25_results.csv";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+});
+</script>
+
+</body>
+</html>
